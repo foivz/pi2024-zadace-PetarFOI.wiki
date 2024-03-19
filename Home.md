@@ -1,7 +1,5 @@
 # Welcome to the pi2024-zadace-PetarFOI wiki!
 
-## Test tablica
-
 ## Zadaća 1 
 
 Rbr. | Naziv poglavlja | Upute
