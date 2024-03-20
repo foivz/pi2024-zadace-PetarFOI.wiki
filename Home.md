@@ -25,7 +25,7 @@ Ostatak dokumenta opisuje tko, kako, na koji način se koristi aplikacija, njezi
 Softversko rješenje u kontekstu sustava komunalnog sistema grada Varaždina ovisi o podacima koje unose radnici koji održavaju i bilježe stanje. Jednako tako, sustav bi sam po sebi trebao biti primjenjiv za bilo koji drugi grad unutar komunalnog sustava Hrvatske te bi trebao biti općenit. Namijenjen je za Windows operativni sustav na stolnim računalima s obzirom da su oni daleko najkorišteniji u Hrvatskim državnim ustanovama, te bi trebao funkcionirati na računalima niskih specifikacija. Mora imati mogućnost priključka na internet radi ažuriranja baze podataka svih računala koja ga koriste, kao i podršku za IPP protokol za ispisivanje informacija.
 
 ### 2.2 Funkcije proizvoda 
-Softver bi trebao sadržavati prvo stranicu za prijavu, kako bi svaki zaposlenik mogao bilježiti vrijeme kada je pokrenuo i zatvorio softver. Nakon toga, trebao bi pružiti pregled najvažnijih informacija, kao što su stanje papira, plastike, stakla i metala. Opcije dostupne korisniku trebale bi uključivati ažuriranje stanja, ispisivanje stanja, printanje stanja i slično.
+Softver bi trebao sadržavati prvo stranicu za prijavu, kako bi svaki zaposlenik mogao bilježiti vrijeme kada je pokrenuo i zatvorio softver. Nakon toga, trebao bi pružiti pregled najvažnijih informacija, kao što su stanje papira, plastike, stakla i metala. Opcije dostupne korisniku trebale bi uključivati ažuriranje stanja, printanje stanja, generiranje izvještaja po vrsti reciklabilnih materijala, sortiranje po svim potrebnim informacijama (cijena, količina, stanje i sl), ažuriranje tj. evidentiranje bi trebalo se pohranjivati kako bi korisnik aplikacije imao uvid kad sve je stanje mijenjano i uvid na stanje skladišta tadašnje evidencije.
 
 ### 2.3 Karakteristike korisnika 
 Tip korisnika koji će koristiti ovaj softver su zaposlenici i administratori. Zaposleni će imati pristup funkcijama koje su već navedene, kao što su ispisivanje naloga, filtriranje, pregledavanje i ažuriranje. Administratori će imati dodatne privilegije, kao što su dodavanje, uklanjanje i mijenjanje praćenih materijala, kao i postavljanje postotka kritičnog stanja. Također će imati pristup funkcijama kao što su upravljanje korisničkim računima, uvid u korištenje aplikacije od strane zaposlenika te dodavanje, uklanjanje i ažuriranje korisničkih računa.
@@ -38,3 +38,5 @@ Predviđa se da će ovo rješenje imati dugoročnu upotrebu i bit će prošireno
 
 ### 2.6 Ostalo 
 Softver bi trebao naglasiti sigurnost. Iako možda nije očekivano da bi netko želio provaliti u EkoInventar, takav incident, koliko god malo vjerojatan, može ozbiljno ugroziti proces recikliranja u području Varaždina i šire.
+
+## 3. Funkcionalni Zahtjevi
