@@ -2,16 +2,18 @@
 
 ## 1. Uvod
 ### 1.1 Svrha
-Dokument je namijenjen Softverskom arhitektu kao uputa modeliranja aplikacije, programeru kao pomoćnu smjernicu za izradu aplikacije te testeru za provjeru je li softversko rješenje pokriva sve zahtjeve.
+Dokument je namijenjen Softverskom arhitektu kao uputa modeliranja aplikacije, programeru kao pomoćnu smjernicu za izradu aplikacije te testeru za provjeru je li softversko rješenje pokriva sve zahtjeve uzet je u obzir IEEE 830-1998 preporuka kao smjernica u pisanju nekih dijelova SRS-a.
 
 ### 1.2 Opseg 
-U domeni javnog sektora, softversko rješenje se uporabljuje kao sistem evidentiranja, praćenje evidencije i općeg pregleda rada centra za recikliranje. Naziv softvera je "EkoInventar". Ovo je potpuno novo rješenje kako do sad ne postoji centraliziran sustav za evidentiranje. Softver će omogućiti jednostavan pristup informacijama  o reciklabilnim materijalima, rezervacijama te statističkim podacima o kupljenim materijalima i stanju skladišta. Unos/izmjenu stanja materijala, autonomni ispis postotka kapaciteta skladišta te notificiranje ako prisegne kritično stanje. Softver neće samostalno izmjenjivati i predviđati stanje skladišta.
+U domeni javnog sektora, softversko rješenje se koristi kao sistem za evidentiranje, praćenje evidencije i općeniti pregled rada centra za recikliranje. Naziv softvera je "EkoInventar". Ovo je potpuno novo rješenje budući da do sada ne postoji centraliziran sustav za evidentiranje. Softver će omogućiti jednostavan pristup informacijama o reciklirajućim materijalima, rezervacijama te statističkim podacima o kupljenim materijalima i stanju skladišta. Unos i izmjenu stanja materijala, autonomni ispis postotka kapaciteta skladišta te obavještavanje ako dostigne kritično stanje su moguće funkcionalnosti. Softver neće samostalno mijenjati i predviđati stanje skladišta. Materijali koji će se pratiti na softveru su: papir, plastika, staklo i metal. Od toga treba pisati cijena po kilogramu u eurima zasebno u jednoj tablici. Kapacitet skladišta za svaki materijal i kritično stanje na skladištu u drugoj tablici.
 
 ### 1.3 Definicije, akronimi i skraćenice 
-OS (Operacijski sustav) - Temeljni program koji upravlja računalom i omogućava interakciju korisnika i računala. IPP (Internet Printing Protocol) - Set pravila koji uređaji koriste za međusobno osposobljavanje printanja dokumenata API (Application Programming Interface) - Programsko sučelje za pristpus funkcionalnosti i podatcima softvera ili servisa.
+_OS (Operacijski sustav)_ - Temeljni program koji upravlja računalom i omogućava interakciju korisnika i računala. _IPP (Internet Printing Protocol)_ - Set pravila koji uređaji koriste za međusobno osposobljavanje printanja dokumenata. _API (Programsko sučelje aplikacije)_ - Programsko sučelje za pristpus funkcionalnosti i podatcima softvera ili servisa. _Centra za recikliranje_ - objekt ili lokacija namijenjena primanju, sortiranju i obradi reciklabilnog otpada radi ponovne uporabe ili prerade u nove proizvode. _Komunalni sistem_ - obuhvaća infrastrukturu, usluge i procese koji se koriste za upravljanje otpadom, vodom, energijom i drugim javnim resursima u urbanim područjima. Ovo uključuje prikupljanje i obradu otpada, pročišćavanje vode, upravljanje energijom i održavanje javnih površina. _Zaposlenik_ - radnik u centru za recikliranje. Kritično stanje na skladištu - postotak kapaciteta po materijalu koji se smatra kritičnim stanjem zalihe ako količina toga materijala se spusti ispod navedenog postotka.
 
 ### 1.4 Reference 
-Budem dodao sve kroz ostatak dokumenta
+[IEEE 830-1998](https://standards.ieee.org/ieee/830/1222/)
+[Reciklarno dvorište Varaždin](https://www.cistoca-vz.hr/RD_Varazdin.html)
+
 
 ### 1.5 Struktura dokumenta 
 Ostatak dokumenta opisuje tko, kako, na koji način se koristi aplikacija, njezina ograničenja i sve ostalo.
@@ -19,17 +21,20 @@ Ostatak dokumenta opisuje tko, kako, na koji način se koristi aplikacija, njezi
 ## 2. Općeniti opis
 
 ### 2.1 Perspektiva proizvoda
-Softversko rješenje je u kontekstu sustava komunalnog sistema grada Varaždina, pa ovisi o inputima radnika koji održavaju i knjiže stanje. Jednako tako sustav bi sam po sebi bi trebao biti moguće rješenje za bilo koji drugi grad komunalnog sistema Hrvatske, te bi trebao biti generalan. Namijenjen je za Windows OS desktop uređaje kako su oni daleko najkorišteniji u Hrvatskim državnim ustanovama i trebao bi se pokrenuti na računalima niskih specifikacija. Mora imati sposobnom priključka na internet za ažuriranje baze svih računala koji ih koriste i IPP protokol za printerski ispis informacija.
+
+Softversko rješenje u kontekstu sustava komunalnog sistema grada Varaždina ovisi o podacima koje unose radnici koji održavaju i bilježe stanje. Jednako tako, sustav bi sam po sebi trebao biti primjenjiv za bilo koji drugi grad unutar komunalnog sustava Hrvatske te bi trebao biti općenit. Namijenjen je za Windows operativni sustav na stolnim računalima s obzirom da su oni daleko najkorišteniji u Hrvatskim državnim ustanovama, te bi trebao funkcionirati na računalima niskih specifikacija. Mora imati mogućnost priključka na internet radi ažuriranja baze podataka svih računala koja ga koriste, kao i podršku za IPP protokol za ispisivanje informacija.
 
 ### 2.2 Funkcije proizvoda 
-Softver bi trebao prvo imati login stranicu, kako bi se svaki zaposlenik mogao bilježiti vremenski, kad je upalio softver pa kad ga je ugasio. nakon toga treba imati pregled najbitnijih informacija to bi bilo stanje papira, plastike, stakla i metala. Opcije dostupne korisniku bu trebali biti ažuriranje stanja, ispis stanja, printanje stanja i sl.
+Softver bi trebao sadržavati prvo stranicu za prijavu, kako bi svaki zaposlenik mogao bilježiti vrijeme kada je pokrenuo i zatvorio softver. Nakon toga, trebao bi pružiti pregled najvažnijih informacija, kao što su stanje papira, plastike, stakla i metala. Opcije dostupne korisniku trebale bi uključivati ažuriranje stanja, ispisivanje stanja, printanje stanja i slično.
 
 ### 2.3 Karakteristike korisnika 
-Tip korisnika koji će koristiti ovaj softver su zaposlenici i administratori. Zaposleni će moći kao do sad navedeno, ispisati naloge, filtrirati, pregledavati, ažurirati i sl. dok će administrator imati dodatnu privilegiju dodavanja, izbacivanja i mijenjanja onoga što pratimo, tipa dodati novi materijali ili maknuti ga, mijenjati postotak kritičnog stanja i ostale manje značajne stvari (uvid u korištenje aplikacije od strane zaposlenika, maknuti račune, dodati ih, ažurirati itd.)
+Tip korisnika koji će koristiti ovaj softver su zaposlenici i administratori. Zaposleni će imati pristup funkcijama koje su već navedene, kao što su ispisivanje naloga, filtriranje, pregledavanje i ažuriranje. Administratori će imati dodatne privilegije, kao što su dodavanje, uklanjanje i mijenjanje praćenih materijala, kao i postavljanje postotka kritičnog stanja. Također će imati pristup funkcijama kao što su upravljanje korisničkim računima, uvid u korištenje aplikacije od strane zaposlenika te dodavanje, uklanjanje i ažuriranje korisničkih računa.
+
 ### 2.4 Ograničenja 
-Aplikacija nije namijenjena za linux/macOS potporu, jer kako skoro pa nitko u državnom sektoru, pogotovo ne radna računala nemaju te operacijske sustave, bila bi prevelika potrošnja vremena i resursa za izgradnju istog. To onda isto uključuje mobilne aplikacije pa mobiteli i tableti isto nisu uzeti u obzir.
+Aplikacija nije namijenjena podršci za druge operacijske sustave osim Windows OS-a jer se rijetko koriste u državnom sektoru, posebno na radnim računalima. Izrada podrške za te operativne sustave bi bila prevelik utrošak vremena i resursa. Isti slučaj vrijedi i za mobilne aplikacije, pa stoga mobiteli i tableti nisu uzeti u obzir.
 
 ### 2.5 Pretpostavke i ovisnost 
-Pretpostavka je da će ovakvo rješenje biti dugoročno korišteno i proširit će se dalje od Varaždina, pa trebat će ugraditi neku vrstu ovisnosti o zajedničkoj bazi podataka preko interneta. Sama jednostavnost aplikacije govori da se neće često ažurirati i neće biti potreba za adaptacijom novih API-a i sl. Pa bi se trebalo naglasiti da je napisano u dosta jednostavnom i poznatom jeziku kako bi kroz dugi niz godina svim inženjerima koji ažuriraju aplikaciju zbog kojekakvog razloga, lako razumiju te ne troši se vrijeme na učenju.
+Predviđa se da će ovo rješenje imati dugoročnu upotrebu i bit će prošireno izvan Varaždina, stoga će biti potrebno ugraditi neku vrstu povezanosti s zajedničkom bazom podataka putem interneta. Budući da će aplikacija ostati jednostavna i rijetko će se ažurirati, te neće zahtijevati prilagodbu novim API-ima i slično, ističe se da je napisana na jednostavnom i poznatom jeziku. To će olakšati razumijevanje svim inženjerima koji je budu ažurirali tijekom dugog vremenskog razdoblja, čime se štedi vrijeme koje bi inače bilo potrošeno na učenje novih tehnologija.
+
 ### 2.6 Ostalo 
-Softver bi trebao naglasiti sigurnost, možda nije očekivanje da bi itko htio provaliti u EkoInventar ali taj događaj, koliko god malo vjerojatan, može upropastiti reciklažu u području Varaždina i šire.
+Softver bi trebao naglasiti sigurnost. Iako možda nije očekivano da bi netko želio provaliti u EkoInventar, takav incident, koliko god malo vjerojatan, može ozbiljno ugroziti proces recikliranja u području Varaždina i šire.
