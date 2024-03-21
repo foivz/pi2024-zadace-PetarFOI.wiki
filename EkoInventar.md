@@ -12,7 +12,10 @@ _OS (Operacijski sustav)_ - Temeljni program koji upravlja računalom i omoguća
 
 ### 1.4 Reference 
 [IEEE 830-1998](https://standards.ieee.org/ieee/830/1222/)
+
 [Reciklarno dvorište Varaždin](https://www.cistoca-vz.hr/RD_Varazdin.html)
+
+[Dokument opisa problemske domene](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Korisni%C4%8Dki%20zahtjevi%20-%20Softver%20za%20upravljanje%20recikliranjem%20i%20kapacitetima%20u%20gradu.pdf)
 
 
 ### 1.5 Struktura dokumenta 
@@ -39,4 +42,5 @@ Predviđa se da će ovo rješenje imati dugoročnu upotrebu i bit će prošireno
 ### 2.6 Ostalo 
 Softver bi trebao naglasiti sigurnost. Iako možda nije očekivano da bi netko želio provaliti u EkoInventar, takav incident, koliko god malo vjerojatan, može ozbiljno ugroziti proces recikliranja u području Varaždina i šire.
 
-## 3. Funkcionalni Zahtjevi
+## 3. Specifični funkcionalni zahtjevi
+
