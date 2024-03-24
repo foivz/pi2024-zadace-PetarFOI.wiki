@@ -23,7 +23,7 @@
    - 4.2. [Performanse softvera](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#42-performanse-softvera)
    - 4.3. [Izvođenje softvera i okruženja](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#43-izvo%C4%91enje-softvera-i-okru%C5%BEenja)
 
-## 5. Skice zaslona
+## 5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#5-skice-zaslona)
    - 5.1. [Stranica za prijavu](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#51-stranica-za-prijavu)
    - 5.2. [Početna stranica](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#52-po%C4%8Detna-stranica)
    - 5.3. [Stranica pregleda](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#53-stranica-pregleda)
