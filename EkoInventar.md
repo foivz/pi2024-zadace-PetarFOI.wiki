@@ -1,4 +1,5 @@
-# O projektu
+<h1 align="center">Specifikacija softverskih zahtjeva za EkoInventar </h1>
+<h2 align="center"> Softver za upravljanje recikliranjem i kapacitetima u gradu <h2>
 
 ## 1. Uvod
 ### 1.1. Svrha
