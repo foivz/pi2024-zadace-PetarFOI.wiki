@@ -15,4 +15,4 @@
    - 2.5 [Pretpostavke i ovisnost](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki#25-pretpostavke-i-ovisnost)
    - 2.6 [Ostalo](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki#26-ostalo)
 
-## 3. [Funkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki#3-funkcionalni-zahtjevi)
+## 3. [Funkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/EkoInventar#3-specifi%C4%8Dni-funkcionalni-zahtjevi)
