@@ -171,33 +171,33 @@ Tek u budućim iteracijama će ostali Funkcijski zahtjevi biti dodani, i naravno
 * **FZ-9** - Sustav će omogućiti praćenje povijesti promjena za svaki materijal uz dokumentiranje svake akcije kao što su dodavanje, modifikacija ili brisanje uz pohranu uz pohranu relativnih metapodataka.
 * **FZ-10** - Sustav će omogućiti administratoru upravljanje korisničkim dozvolama i pristupom podacima putem administratorskog sučelja.
 
-# 4. NEFUNKCIONALNI ZAHTJEVI
+## 4. NEFUNKCIONALNI ZAHTJEVI
 
-  ## 4.1. Izgled softvera
+  ### 4.1. Izgled softvera
    NFZ-1 - Sustav će interakciju s korisnikom i administratorom omogućiti preko grafičkog sučelja.
    NFZ-2 - Sustav će imati kelly-green - bijelu paletu boja
 
-  ## 4.2. Performanse softvera
+ ### 4.2. Performanse softvera
   NFZ-3 - Lokalne (ne ovisne o internetu) funkcionalnosti će biti dostupne 24 sata u danu 365 dana u godini.
 
-  ## 4.3. Izvođenje softvera i okruženja
+  ### 4.3. Izvođenje softvera i okruženja
   NFZ-4 - Sustav treba raditi na računalima s Windows 11 operacijskim sustavom. 
 
-# 5. SKICE ZASLONA
-  ## 5.1. Stranica za prijavu
+## 5. SKICE ZASLONA
+  ### 5.1. Stranica za prijavu
   ![Stranica za prijavu](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Prijavna%20stranica.jpg)
 
-  ## 5.2. Početna stranica
+  ### 5.2. Početna stranica
   ![Početna stranica](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Pocetna%20stranica.jpg)
 
-  ## 5.3. Stranica pregleda
+  ### 5.3. Stranica pregleda
   ![Pregledna stranica](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Stranica%20pregleda.jpg)
 
-  ## 5.4. Stranica unosa
+  ### 5.4. Stranica unosa
   ![Pregled unosa](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Stranica%20unosa.jpg)
 
-  ## 5.5. Stranica ispisa
+  ### 5.5. Stranica ispisa
   ![Pregled ispisa](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Stranica%20ispisa.jpg)
 
-  ## 5.6. Stranica statistike
+  ### 5.6. Stranica statistike
   ![Pregled statistike](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Stranica%20statistike.jpg)
