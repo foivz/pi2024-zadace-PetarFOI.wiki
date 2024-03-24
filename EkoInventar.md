@@ -97,7 +97,7 @@ Identifikator|FZ-4
 Zahtjev|Sustav će omogućiti korisniku prikaz statistički podataka
 Obrazloženje |Softver bi trebao omogućiti korisniku da dohvati statističke podatke o materijalima tako da su prikazani u prikladnom sučelju. Ovi statistički podaci mogu prikazati: ukupnu količinu svakog materijala dostupnog u sustavu, prosječnu cijenu materijala, najčešće korištene materijale te trendove potrošnje materijala kroz vremensko razdoblje. Sučelje bi trebalo omogućiti korisnicima da pregledavaju ove statističke podatke na intuitivan način, koristeći filtre i opcije sortiranja prema njihovim potrebama, također trebaju biti prikazani brojčano i/ili grafički oviseći da li ima smisla to prikazati. Ograničenja pri prikazu statističkih podataka mogu biti: nasumična promjena podataka i u sučelju da se vide simulirane promjene, korisnik bi trebao ručno izmijeniti podatke u odgovarajućem sučelju kako bi se primijenile promjene.
 Način provjere | Nasumičan prikaz statističkih podatka korisniku, sa odgovarajućim podatcima, svaki filter koji je omogućen korisniku treba pravilno raditi.
-Prioritet[1-5] | 3
+Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
 
 Naziv|Opis
@@ -151,7 +151,22 @@ Identifikator|FZ-10
 Zahtjev|Sustav će omogućiti administratoru upravljanje korisničkim dozvolama i pristupom podacima putem administratorskog sučelja.
 Obrazloženje | Upravljanje korisničkim dozvolama i pristupom podacima je ključno za osiguranje sigurnosti i zaštite podataka. Administratorsko sučelje omogućuje administratorima da definiraju različite razine pristupa za korisničke račune, osiguravajući da svaki korisnik ima samo pristup podacima koji su im potrebni za obavljanje svojih zadataka. Ovo sprječava neovlašteni pristup osjetljivim podacima i minimizira rizik od zloupotrebe ili curenja podataka.
 Način provjere | Nakon određene modifikacija, primjerice brisanje računa. Više se ne bi moglo pristupiti aplikaciji putem podataka toga računa.
-Prioritet[1-5] | 2
+Prioritet[1-5] | 3
 Izvor/Porijeklo | Administracija.
 
 ## 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera, biti će realizirani samo zahtjevi sa prioritetima 1 i 2
+to su:
+
+* **FZ-1** - Sustav će omogućiti ručni unos podataka o materijalu (samo brojčane vrijednosti).
+* **FZ-2** - Sustav će omogućiti prikaz dohvaćenih podataka.
+* **FZ-3** - Sustav će omogućiti korisniku izradu izvješća o stanju materijala.
+* **FZ-4** - Sustav će omogućiti korisniku prikaz statistički podataka.
+* **FZ-5** - Sustav će omogućiti administratoru kreiranje korisničkog računa.
+* **FZ-7** - Sustav će omogućiti korisniku mogućnost printanja preko aplikacije.
+
+Tek u budućim iteracijama će ostali Funkcijski zahtjevi biti dodani, i naravno ima prostor za potencijalno još zahtjeva u još daljnim iteracijama, kojima se ovaj dokument ne bavi, zahtjevim u budućim iteracijama su:
+* **FZ-6** - Sustav će omogućiti administratoru modificiranje podataka o materijalima.
+* **FZ-8** - Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte. Samo sama aplikacija i administratori će imati mogućnost slanja ovih obavijesti.
+* **FZ-9** - Sustav će omogućiti praćenje povijesti promjena za svaki materijal uz dokumentiranje svake akcije kao što su dodavanje, modifikacija ili brisanje uz pohranu uz pohranu relativnih metapodataka.
+* **FZ-10** - Sustav će omogućiti administratoru upravljanje korisničkim dozvolama i pristupom podacima putem administratorskog sučelja.
