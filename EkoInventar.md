@@ -31,7 +31,7 @@ U domeni javnog sektora, softversko rješenje se koristi kao sistem za evidentir
 
 [Reciklarno dvorište Varaždin](https://www.cistoca-vz.hr/RD_Varazdin.html)
 
-[Dokument opisa problemske domene](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Korisni%C4%8Dki%20zahtjevi%20-%20Softver%20za%20upravljanje%20recikliranjem%20i%20kapacitetima%20u%20gradu.pdf)
+[Dokument opisa problemske domene](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Korisni%C4%8Dki%20zahtjevi%20-%20Softver%20za%20upravljanje%20recikliranjem%20i%20kapacitetima%20u%20gradu.pdf)
 
 
 ### 1.5. Struktura dokumenta 
