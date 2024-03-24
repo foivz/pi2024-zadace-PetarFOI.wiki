@@ -171,16 +171,16 @@ Tek u budućim iteracijama će ostali Funkcijski zahtjevi biti dodani, i naravno
 * **FZ-9** - Sustav će omogućiti praćenje povijesti promjena za svaki materijal uz dokumentiranje svake akcije kao što su dodavanje, modifikacija ili brisanje uz pohranu uz pohranu relativnih metapodataka.
 * **FZ-10** - Sustav će omogućiti administratoru upravljanje korisničkim dozvolama i pristupom podacima putem administratorskog sučelja.
 
-4. NEFUNKCIONALNI ZAHTJEVI
+# 4. NEFUNKCIONALNI ZAHTJEVI
 
-  4.1. Izgled softvera
+  ## 4.1. Izgled softvera
    NFZ-1 - Sustav će interakciju s korisnikom i administratorom omogućiti preko grafičkog sučelja.
    NFZ-2 - Sustav će imati kelly-green - bijelu paletu boja
 
-  4.2. Performanse softvera
+  ## 4.2. Performanse softvera
   NFZ-3 - Lokalne (ne ovisne o internetu) funkcionalnosti će biti dostupne 24 sata u danu 365 dana u godini.
 
-  4.3. Izvođenje softvera i okruženja
+  ## 4.3. Izvođenje softvera i okruženja
   NFZ-4 - Sustav treba raditi na računalima s Windows 11 operacijskim sustavom. 
 
 # 5. SKICE ZASLONA
