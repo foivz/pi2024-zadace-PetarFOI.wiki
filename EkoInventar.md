@@ -23,6 +23,8 @@ U domeni javnog sektora, softversko rješenje se koristi kao sistem za evidentir
 **Kritično stanje na skladištu** - postotak kapaciteta po materijalu koji se smatra kritičnim stanjem zalihe ako količina toga materijala se spusti ispod navedenog postotka.
 
 **Administrator** - Ovlaštena pozicija zaposlenika koji su odgovorni za sve administrative poslove organizacije. U kontekstu aplikacije ovlast administratora može imati više pozicija, primjerice voditelj, direktor i sl. oviseći o strukturi zaposlenih.
+
+
 ### 1.4. Reference 
 [IEEE 830-1998](https://standards.ieee.org/ieee/830/1222/)
 
