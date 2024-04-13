@@ -71,7 +71,7 @@ Elaboracija ostalis aspekata aplikacije nije potrebna.
 Naziv|Opis
 -|-
 Identifikator|FZ-1
-Zahtjev|Sustav će omogućiti ručni unos podataka o materijalu (samo brojčane vrijednosti).
+Zahtjev|Sustav će omogućiti ručni unos podataka o materijalu.
 Obrazloženje | Korisnici softvera trebaju imati metodu unosa podataka da bi uopće bilo moguće njihovo praćenje. Ograničenja ovog zahtjeva su da unos može biti samo ne negativna brojčana vrijednost. Podatci koji se unose su : metal, plastika, staklo i papir.
 Način provjere | Uneseni podaci moraju biti vidljivi odmah nakon unosa i dostupni u svakom trenutku kad korisnih se nalazi na stranici programa gdje bi isti trebali pisati.
 Prioritet[1-5] | 1
