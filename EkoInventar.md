@@ -3,10 +3,12 @@
 
 ## 1. Uvod
 ### 1.1. Svrha
-Dokument je namijenjen Softverskom arhitektu kao uputa modeliranja aplikacije, programeru kao pomoćnu smjernicu za izradu aplikacije i testeru za provjeru je li softversko rješenje pokriva sve zahtjeve uzet je u obzir IEEE 830-1998 preporuka kao smjernica u pisanju nekih dijelova SRS-a.
+Dokument je namijenjen softverskom arhitektu kao uputa za modeliranje aplikacije, programeru kao smjernica za izradu aplikacije te testeru za provjeru pokrivanja svih zahtjeva. Pri pisanju određenih dijelova SRS-a uzeta je u obzir preporuka IEEE 830-1998 kao smjernica.
 
 ### 1.2. Opseg 
-U domeni javnog sektora, softversko rješenje se koristi kao sistem za evidentiranje, praćenje evidencije i općeniti pregled rada centra za recikliranje. Naziv softvera je "EkoInventar". Ovo je potpuno novo rješenje budući da do sada ne postoji centraliziran sustav za evidentiranje. Softver će omogućiti jednostavan pristup informacijama o reciklirajućim materijalima, rezervacijama i statističkim podacima o kupljenim materijalima i stanju skladišta. Unos i izmjenu stanja materijala, autonomni ispis postotka kapaciteta skladišta i obavještavanje ako dostigne kritično stanje su moguće funkcionalnosti. Softver neće samostalno mijenjati i predviđati stanje skladišta. Materijali koji će se pratiti na softveru su: papir, plastika, staklo i metal. Od toga treba pisati cijena po kilogramu u eurima zasebno u jednoj tablici. Kapacitet skladišta za svaki materijal i kritično stanje na skladištu u drugoj tablici.
+U javnom sektoru, softversko rješenje "EkoInventar" koristi se kao sustav za evidentiranje, praćenje evidencije i općeniti pregled rada centra za recikliranje. Ovo je potpuno novo rješenje, s obzirom na nedostatak centraliziranog sustava za evidentiranje do sada. Softver omogućuje jednostavan pristup informacijama o reciklirajućim materijalima, rezervacijama te statističkim podacima o kupljenim materijalima i stanju skladišta. Funkcionalnosti uključuju unos i izmjenu stanja materijala, autonomni ispis postotka kapaciteta skladišta te obavještavanje ako dostigne kritično stanje. Važno je napomenuti da softver neće samostalno mijenjati ili predviđati stanje skladišta. Materijali koji će se pratiti u softveru su: papir, plastika, staklo i metal. Za svaki od njih bit će navedena cijena po kilogramu u eurima, odvojeno u jednoj tablici. Kapacitet skladišta i kritično stanje za svaki materijal bit će prikazani u drugoj tablici.
+
+U aplikaciji "EkoInventar" detaljno se prate cijene materijala kako bi korisnici imali jasnu sliku o financijskim aspektima recikliranja. Na primjer, cijena papira iznosi 0.03 eura po kilogramu, plastike 0.04 eura po kilogramu, stakla 0.02 eura po kilogramu i metala 0.06 eura po kilogramu. Također, evidentirani su i trenutni kapaciteti skladišta za svaki od materijala: papir (2000 kg), plastika (3000 kg), staklo (2500 kg) i metal (1500 kg). Ovim se osigurava efikasno upravljanje zaliham i praćenje financijskih aspekata recikliranja.
 
 ### 1.3. Definicije, akronimi i skraćenice 
 **OS (Operacijski sustav)** - Temeljni program koji upravlja računalom i omogućava interakciju korisnika i računala.
@@ -21,7 +23,7 @@ U domeni javnog sektora, softversko rješenje se koristi kao sistem za evidentir
 
 **Zaposlenik** - radnik u centru za recikliranje
 
-**Kritično stanje na skladištu** - postotak kapaciteta po materijalu koji se smatra kritičnim stanjem zalihe ako količina toga materijala se spusti ispod navedenog postotka.
+**Kritično stanje na skladištu** - Kritično stanje zalihe postiže se kada količina određenog materijala padne ispod određenog postotka kapaciteta skladišta. Na primjer, ako se za papir odredi da je kritično stanje kada količina padne ispod 20% kapaciteta skladišta, tada će softver generirati obavijest kada količina papira u skladištu padne ispod te razine.
 
 **Administrator** - Ovlaštena pozicija zaposlenika koji su odgovorni za sve administrative poslove organizacije. U kontekstu aplikacije ovlast administratora može imati više pozicija, primjerice voditelj, direktor i sl. oviseći o strukturi zaposlenih.
 
@@ -40,8 +42,7 @@ Ostatak dokumenta opisuje tko, kako, na koji način se koristi aplikacija, njezi
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
-
-Softversko rješenje u kontekstu sustava komunalnog sistema grada Varaždina ovisi o podacima koje unose radnici koji održavaju i bilježe stanje. Jednako tako, sustav bi sam po sebi trebao biti primjenjiv za drugi grad unutar komunalnog sustava Hrvatske te bi trebao biti općenit. Namijenjen je za Windows operativni sustav na stolnim računalima s obzirom da su oni daleko najkorišteniji u Hrvatskim državnim ustanovama, te bi trebao funkcionirati na računalima niskih specifikacija. Mora imati mogućnost priključka na internet radi ažuriranja baze podataka svih računala koja ga koriste, kao i podršku za IPP protokol za ispisivanje informacija.
+Softversko rješenje u kontekstu sustava komunalnog sistema grada Varaždina oslanja se na podatke koje unose radnici koji održavaju i bilježe stanje. Sustav treba biti prilagodljiv i primjenjiv za druge gradove unutar komunalnog sustava Hrvatske te bi trebao biti općenit. Posebno je namijenjen za Windows operativni sustav, s obzirom da su računala s tim operativnim sustavom najčešće korištena u hrvatskim državnim ustanovama, te treba funkcionirati na računalima s niskim specifikacijama. Bitna je mogućnost povezivanja na internet radi ažuriranja baze podataka svih računala koja koriste softver, kao i podrška za IPP protokol za ispisivanje informacija.
 
 ### 2.2. Funkcije proizvoda 
 Softver bi trebao sadržavati prvo stranicu za prijavu, da svaki zaposlenik može bilježiti vrijeme kada je pokrenuo i zatvorio softver. Nakon toga, trebao bi pružiti pregled najvažnijih informacija, kao što su:
@@ -54,13 +55,13 @@ Softver bi trebao sadržavati prvo stranicu za prijavu, da svaki zaposlenik mož
 
 
 ### 2.3. Karakteristike korisnika 
-Tip korisnika koji će koristiti ovaj softver su zaposlenici i administratori. Zaposleni će imati pristup funkcijama koje su već navedene, kao što su ispisivanje naloga, filtriranje, pregledavanje i ažuriranje. Administratori će imati dodatne privilegije, kao što su dodavanje, uklanjanje i mijenjanje praćenih materijala, kao i postavljanje postotka kritičnog stanja. Također će imati pristup funkcijama kao što su upravljanje korisničkim računima, uvid u korištenje aplikacije od strane zaposlenika te dodavanje, uklanjanje i ažuriranje korisničkih računa.
+Korisnici ovog softvera podijeljeni su u dvije glavne kategorije: zaposlenici i administratori. Zaposlenici će imati pristup osnovnim funkcijama, uključujući ispisivanje naloga, filtriranje, pregledavanje i ažuriranje podataka. S druge strane, administratori će imati dodatne privilegije koje uključuju dodavanje, uklanjanje i mijenjanje praćenih materijala, kao i postavljanje postotka kritičnog stanja. Također će imati pristup funkcijama za upravljanje korisničkim računima, praćenje korištenja aplikacije od strane zaposlenika te dodavanje, uklanjanje i ažuriranje korisničkih računa.
 
 ### 2.4. Ograničenja 
-Aplikacija nije namijenjena podršci za druge operacijske sustave osim Windows OS-a jer se rijetko koriste u državnom sektoru, posebno na radnim računalima. Izrada podrške za takve operativne sustave bi bila prevelik utrošak vremena i resursa. Isti slučaj vrijedi i za mobilne aplikacije, pa stoga mobiteli i tableti nisu uzeti u obzir. Administratori bi trebali biti jedini koji imaju mogućnost izrade i modifikacije korisničkih računa da se spriječi korištenje aplikacije od strane ljudi van komunalnog sistema, međutim, mora se naglasiti da naručitelj nije specificirao ovakve zahtjeve ali bez njih aplikacija bi bila ugrožena.
+Aplikacija nije namijenjena podršci za druge operativne sustave osim Windows OS-a, budući da se rijetko koriste u ovakvim poduzećima, posebno na radnim računalima. Izrada podrške za takve operativne sustave bi bila prevelik utrošak vremena i resursa. Isti je slučaj i za mobilne aplikacije, pa stoga mobiteli i tableti nisu uzeti u obzir. Administratori bi trebali imati jedini pristup izradi i modifikaciji korisničkih računa kako bi se spriječilo korištenje aplikacije od strane osoba izvan komunalnog sustava. Važno je napomenuti da naručitelj nije specificirao ove zahtjeve, ali njihovo uvođenje ključno je za sigurnost i integritet aplikacije.
 
 ### 2.5. Pretpostavke i ovisnost 
-Predviđa se da će ovo rješenje imati dugoročnu upotrebu i bit će prošireno izvan Varaždina, stoga će biti potrebno ugraditi neku vrstu povezanosti s zajedničkom bazom podataka putem interneta. Budući da će aplikacija ostati jednostavna i rijetko će se ažurirati, neće zahtijevati prilagodbu novim API-ima i slično, ističe se da je napisana na jednostavnom i poznatom jeziku. To će olakšati razumijevanje svim inženjerima koji je budu ažurirali tijekom dugog vremenskog razdoblja, čime se štedi vrijeme koje bi inače bilo potrošeno na učenje novih tehnologija.
+Predviđa se da će ovo rješenje imati dugoročnu upotrebu i bit će prošireno izvan Varaždina, stoga će biti potrebno ugraditi neku vrstu povezanosti s zajedničkom bazom podataka putem interneta. Budući da će aplikacija ostati jednostavna i rijetko će se ažurirati, neće zahtijevati prilagodbu novim API-ima i slično. Ističe se da je napisana na jednostavnom i poznatom jeziku. To će olakšati razumijevanje svim inženjerima koji je budu ažurirali tijekom dugog vremenskog razdoblja, čime se štedi vrijeme koje bi inače bilo potrošeno na učenje novih tehnologija.
 
 ### 2.6. Ostalo 
 Elaboracija ostalis aspekata aplikacije nije potrebna.
@@ -79,8 +80,8 @@ Izvor/Porijeklo | Korisnički zahtjev.
 Naziv|Opis
 -|-
 Identifikator|FZ-2
-Zahtjev|Sustav će omogućiti prikaz dohvaćenih podataka.
-Obrazloženje | Korisnik mora imati način za pregled podataka koji su pretraženi, uz dodatne mogućnosti sortiranja podataka prema različitim parametrima. To uključuje sortiranje po postotku, kako od najvećeg prema najmanjem, tako i obrnuto i sortiranje po datumu zadnje izmjene, kako od najkasnijeg prema najranijem, tako i obrnuto. Također, treba omogućiti sortiranje po količini, kako od najveće prema najmanjoj, tako i obrnuto, uzimajući u obzir jediničnu cijenu prikazanu u eur/kg, i to od najskuplje do najjeftinije i obrnuto. Ograničenje je da zahtjev ne može filtrirati po prilagođenim filterima, tj. filterima koji nisu navedeni u obrazloženju.
+Zahtjev|Sustav će omogućiti prikazivanje pretraženih podataka o materijalima.
+Obrazloženje | Korisnik treba imati način za pregled podataka koji su pretraženi, uz dodatne mogućnosti sortiranja podataka prema različitim parametrima. To uključuje sortiranje po postotku, kako od najvećeg prema najmanjem, tako i obrnuto, te sortiranje po datumu zadnje izmjene, kako od najkasnijeg prema najranijem, tako i obrnuto. Također, treba omogućiti sortiranje po količini, kako od najveće prema najmanjoj, tako i obrnuto, uzimajući u obzir jediničnu cijenu prikazanu u eur/kg, i to od najskuplje do najjeftinije i obrnuto. Ograničenje je da zahtjev ne može filtrirati po prilagođenim filterima, tj. filterima koji nisu navedeni u obrazloženju.
 Način provjere | Nakon dohvata podataka, korisniku trebaju isti biti prikazani na stranici aplikacije, sa svim potrebnim informacijama, nadalje nakon svakog klika mišem na određeni parametar, korisniku bi se pregled trebao primijeniti po tome kako ih je on odabrao.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
@@ -89,7 +90,7 @@ Naziv|Opis
 -|-
 Identifikator|FZ-3
 Zahtjev|Sustav će omogućiti korisniku izradu izvješća o stanju materijala.
-Obrazloženje | Korisnik treba imati mogućnost da izradi izvještaj pojedinih materijala sa tim da ima opciju koje materijale želi u izvješću, bilo to samo jedan materijal ili više. Također u izvješću treba biti sadržano trenutačni količinski iznos svih materijala, ukupan iznos, postotak popunjenog kapaciteta, postotak kritičnog stanja, cijena materijala po kilogramima i trenutna ukupna cijena proizvoda (trenutačni kapacitet * cijena po kilogramu). Korisnik bi trebao imati opciju ispisa izvješća unutar same aplikacije, PDFa, word docx ili printanja Ograničenje zahtjeva je da nema mogućnost ispisa tko je zahtijevao izvješće. Ne može više metoda ispisa izvješća primijeniti na isto izvješće, već mora birati u kojem formatu će ispisati.
+Obrazloženje | Korisnik treba imati mogućnost izrade izvješća o pojedinim materijalima, s opcijom odabira materijala koji će biti uključeni u izvješće, bilo da se radi o jednom materijalu ili više njih. Izvješće treba sadržavati sljedeće informacije: trenutačni količinski iznos svakog materijala, ukupan iznos, postotak popunjenog kapaciteta, postotak kritičnog stanja, cijenu materijala po kilogramu te trenutnu ukupnu cijenu proizvoda (trenutačni kapacitet * cijena po kilogramu). Korisnik bi trebao imati opciju ispisa izvješća unutar same aplikacije, u PDF-u, Word dokumentu ili putem printanja. Ograničenje je da nema mogućnost ispisa informacija o tome tko je zahtijevao izvješće. Također, korisnik ne može primijeniti više metoda ispisa na isto izvješće, već mora odabrati jedan format za ispis.
 Način provjere | Pregled samog izvješća nakon podnesenog zahtjeva uz sve informacije koje trebaju biti prikazane u istom.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
@@ -98,7 +99,7 @@ Naziv|Opis
 -|-
 Identifikator|FZ-4
 Zahtjev|Sustav će omogućiti korisniku prikaz statistički podataka
-Obrazloženje |Softver bi trebao omogućiti korisniku da dohvati statističke podatke o materijalima tako da su prikazani u prikladnom sučelju. Ovi statistički podaci mogu prikazati: ukupnu količinu svakog materijala dostupnog u sustavu, prosječnu cijenu materijala, najčešće korištene materijale te trendove potrošnje materijala kroz vremensko razdoblje. Sučelje bi trebalo omogućiti korisnicima da pregledavaju ove statističke podatke na intuitivan način, koristeći filtre i opcije sortiranja prema njihovim potrebama, također trebaju biti prikazani brojčano i/ili grafički oviseći je li ima smisla to prikazati. Ograničenja pri prikazu statističkih podataka mogu biti: nasumična promjena podataka i u sučelju da se vide simulirane promjene, korisnik bi trebao ručno izmijeniti podatke u odgovarajućem sučelju da bi se primijenile promjene.
+Obrazloženje |Softver bi trebao omogućiti korisnicima dohvat statističkih podataka o materijalima putem prikladnog sučelja. Ovi statistički podaci mogu obuhvaćati: Ukupnu količinu svakog materijala dostupnog u sustavu.Prosječnu cijenu materijala.Najčešće korištene materijale.Trendove potrošnje materijala kroz vremensko razdoblje.Sučelje bi trebalo omogućiti korisnicima intuitivan pregled ovih statističkih podataka kroz filtre i opcije sortiranja, te bi trebali biti prikazani i numerički i/ili grafički, ovisno o njihovoj prirodi. Ograničenja pri prikazu statističkih podataka mogu uključivati nasumične promjene podataka u sučelju radi simuliranja promjena.U tom slučaju, korisnik bi trebao ručno izmijeniti podatke u odgovarajućem sučelju da bi se primijenile promjene.
 Način provjere | Nasumičan prikaz statističkih podatka korisniku, sa odgovarajućim podatcima, svaki filter koji je omogućen korisniku bi trebao pravilno raditi.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
@@ -133,8 +134,8 @@ Izvor/Porijeklo | Korisnički zahtjev, uprava.
 Naziv|Opis
 -|-
 Identifikator|FZ-8
-Zahtjev|Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte. Samo sama aplikacija i administratori će imati mogućnost slanja ovih obavijesti.
-Obrazloženje | Aplikacija bi trebala obavještavati korisnike o određenim stvarima na primjer: <ul><li>Postotak stanja nekog materijala prilazi kritičnom stanju (predlažemo do 5%)</li><li>Postotak stanja nekog materijala prilazi 100% (predlažemo obavijest nakon prelaska 90% kapaciteta)</li><li>Obavijesti administratora, direktora ili drugih voditelja centra za recikliranje</li></ul>Trebao bi administrator imati mogućnost slanja obavijesti ručno ili automatski zadati sistemu slanje, oviseći koja je vrsta obavijesti. 
+Zahtjev|Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte.
+Obrazloženje | Samo sama aplikacija i administratori će imati mogućnost slanja ovih obavijesti. Aplikacija bi trebala obavještavati korisnike o određenim stvarima na primjer: <ul><li>Postotak stanja nekog materijala prilazi kritičnom stanju (predlažemo do 5%)</li><li>Postotak stanja nekog materijala prilazi 100% (predlažemo obavijest nakon prelaska 90% kapaciteta)</li><li>Obavijesti administratora, direktora ili drugih voditelja centra za recikliranje</li></ul>Trebao bi administrator imati mogućnost slanja obavijesti ručno ili automatski zadati sistemu slanje, oviseći koja je vrsta obavijesti. 
 Način provjere | Nakon automatskog odabira slanja ili ručnog, obavijest bi trebala stići svim korisnicima kojima je namijenjena
 Prioritet[1-5] | 5
 Izvor/Porijeklo | Administracija.
@@ -142,7 +143,7 @@ Izvor/Porijeklo | Administracija.
 Naziv|Opis
 -|-
 Identifikator|FZ-9
-Zahtjev|Sustav će omogućiti praćenje povijesti promjena za svaki materijal uz dokumentiranje svake akcije kao što su dodavanje, modifikacija ili brisanje uz pohranu uz pohranu relativnih metapodataka.
+Zahtjev|Sustav će omogućiti praćenje povijesti ažuriranja za svaki materijal uz dokumentiranje svakih metapodataka.
 Obrazloženje | Praćenje povijesti promjena za svaki materijal je bitno radi osiguranja transparentnosti i pouzdanosti podataka. Dokumentiranje svake akcije omogućuje korisnicima da vide kako se materijali mijenjaju tijekom vremena, što je ključno za donošenje informiranih odluka. Pohrana relativnih metapodataka omogućuje detaljan uvid u svaku promjenu, uključujući tko je izvršio promjenu, kada je izvršena i koje su specifične informacije bile promijenjene. Ovo poboljšava transparentnost, olakšava praćenje odgovornosti i pomaže u rješavanju eventualnih problema s podacima.
 Način provjere | Nakon bilo kakve promjene nekog materijala. Trebao bi isti korak biti spremljen u povijesti promjena, sa svim podatcima o modifikaciji.
 Prioritet[1-5] | 3
