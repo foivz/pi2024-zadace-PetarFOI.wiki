@@ -9,3 +9,20 @@ U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Ru
 
 ## 2.2 Specifikacija slučaja korištenja - Modificiranje podataka o materijalima
 ### 2.2.1 Detaljna specifikacija - Modifiiciranje podataka o materijalima
+Naziv|Opis
+------|--------- 
+Naziv| Modifiiciranje podataka o materijalima
+Kratki opis| Po potrebi, administratori mogu promjeniti određene dijelove podataka o materijalima, njihovu cijenu, maksimalan kapacitet, kritično stanje i mogu brisati/dodavati nove materijale u sustav.
+Sudionici| Administrator
+Okidači| Administrator pristupa sučelju za modificiranje podataka o materijalima
+Preduvjet| Administrator je prijavljen u aplikaciju.
+Stanje sustava nakon uspješnog izvršenja| Modifikacije su pohranjene i vidljive u aplikaciji.
+Iznimke| Unos ne dopuštenih znakova
+Stanje sustava nakon pojave iznimke| Sustav šalje poruku o grešci i podaci nisu pohranjeni
+Standardni proces| <ol><li>Administrator pristupa sučelju za modificiranje podataka o materijalima</li><li>Sustav prikazuje sve materijale</li><li>Administrator odabire materijal za modifikaciju</li><li>Administrator mijena cijenu materijala</li><li>Sustav provjerava ispravnost unesenih podataka</li><li>Podaci su pohranjeni i vidljivi u sustavu</li><li>Sustav šalje poruku administratoru o uspješnoj izmjeni podataka</li></ol>
+Alternativni procesi| <ul><li>(1-2) Isti koa i standardni proces</li><li>(3) stvara stavku novog materijala</li><li>(4)Mijenja kapacitet</li><li>(1-3)isto ko u standardnom, (4) mijenja kritično stanje</li><li>(6) Sustav šalje poruku administratoru o krivo unesenoj vrijednosti</li></ul>
+
+### 2.2.2. Skice ekrana uklju;enih - Modifikacije podataka o materijalima
+![Skica ekrana 1](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Modifikacija%201.jpg)
+![Skica ekrana 2](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Modifikacija%202.jpg)
+
