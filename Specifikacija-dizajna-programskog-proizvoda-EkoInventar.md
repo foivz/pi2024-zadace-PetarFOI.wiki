@@ -38,3 +38,11 @@ Materijal dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu p
 ![Dijagram aktivnosti - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Activity%20Diagram.jpg)
 
 U konkretnom slučaju korištenja imamo dva sudionika: Administratora i EkoInventar (sustav). Okidač je Administrator, pa se početni čvor nalazi u njegovoj domeni odgovornosti. Administrator otvara sučelje za modificiranje podataka, odabire novi materijal ili modifikaciju postojećeg, te unosi podatke. EkoInventar preuzima podatke, nakon čega provjerava svaki pojedinačni podatak kako bi utvrdio je li ispravno unesen (npr. ne smije biti negativne vrijednosti za cijenu). Ako je bilo koji podatak krivo unesen, sustav zaključuje aktivnost kao krivo unesenu. Inače, zaključuje aktivnost kao ispravno unesenu. Ako je provjera prošla s rezultatom točnog unosa, sustav vraća poruku Administratoru da je unos točan; u suprotnom, vraća poruku da je unos kriv.
+
+## 2.2.5 Dijagram klasa - Modifikacija podataka o materijalima
+
+![Dijagram klasa - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Use%20Case%20Diagram2.jpg)
+
+
+U ovom slučaju imamo pet klasa. Veza između Administratora i Osobe je generalizacija, jer klasa Osoba generalizira ono što se pojavljuje više puta.
+Između Administratora i SučeljaModificiranja te Materijala imamo usmjerene asocijacije, jer klasa Administrator ima znanje o tim klasama, dok obrnuto ne vrijedi. Klasa SučeljeModificiranja putem metode getAtribute dohvaća objekt klase Modifikator, što predstavlja osnovnu agregaciju. Instanca Materijala uvijek nastaje unutar već postojeće instance klase Modifikator, pa je prikazana kao kompozicija.
