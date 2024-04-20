@@ -123,7 +123,7 @@ Naziv|Opis
 -|-
 Identifikator|FZ-6
 Zahtjev|Sustav će omogućiti administratoru modificiranje podataka o materijalima.
-Obrazloženje | Ovo uključuje koje sve materijale imaju na skladištu, mijenjanje vrijednosti kapaciteta, postotak kritičnog postotka i cijene po kilogramu za svaki proizvod. Svrha ovoga je dugoročna i kratkotrajna fleksibilnost softverskog rješenja jer nije realno očekivati fiksnu cijenu po kilogramu, niti kapaciteta skladišta.  
+Obrazloženje | Ovo uključuje koje sve materijale imaju na skladištu, mijenjanje vrijednosti kapaciteta, postotak kritičnog postotka i cijene po kilogramu za svaki proizvod. Svrha ovoga je dugoročna i kratkotrajna fleksibilnost softverskog rješenja jer nije realno očekivati fiksnu cijenu po kilogramu, niti kapaciteta skladišta, i omogućuje korisniku dodavanje novih materijala.  
 Način provjere | Administrator kroz njegovo sučelje može mijenjati sve potrebne vrijednosti i biti će vidljive na svim aplikacijama drugih korisnika.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev, administracija.
