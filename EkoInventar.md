@@ -73,7 +73,7 @@ Naziv|Opis
 Identifikator|FZ-1
 Zahtjev|Sustav će omogućiti ručni unos podataka o materijalu.
 Obrazloženje | Korisnici softvera trebaju imati metodu unosa podataka da bi uopće bilo moguće njihovo praćenje. Ograničenja ovog zahtjeva su da unos može biti samo ne negativna brojčana vrijednost. Podatci koji se unose su : metal, plastika, staklo i papir.
-Način provjere | Uneseni podaci moraju biti vidljivi odmah nakon unosa i dostupni u svakom trenutku kad korisnih se nalazi na stranici programa gdje bi isti trebali pisati.
+Način provjere | Uneseni podaci će biti vidljivi odmah nakon unosa i dostupni u svakom trenutku.
 Prioritet[1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjev.
 
@@ -82,7 +82,7 @@ Naziv|Opis
 Identifikator|FZ-2
 Zahtjev|Sustav će omogućiti prikazivanje pretraženih podataka o materijalima.
 Obrazloženje | Korisnik treba imati način za pregled podataka koji su pretraženi, uz dodatne mogućnosti sortiranja podataka prema različitim parametrima. To uključuje sortiranje po postotku, kako od najvećeg prema najmanjem, tako i obrnuto, te sortiranje po datumu zadnje izmjene, kako od najkasnijeg prema najranijem, tako i obrnuto. Također, treba omogućiti sortiranje po količini, kako od najveće prema najmanjoj, tako i obrnuto, uzimajući u obzir jediničnu cijenu prikazanu u eur/kg, i to od najskuplje do najjeftinije i obrnuto. Ograničenje je da zahtjev ne može filtrirati po prilagođenim filterima, tj. filterima koji nisu navedeni u obrazloženju.
-Način provjere | Nakon dohvata podataka, korisniku trebaju isti biti prikazani na stranici aplikacije, sa svim potrebnim informacijama, nadalje nakon svakog klika mišem na određeni parametar, korisniku bi se pregled trebao primijeniti po tome kako ih je on odabrao.
+Način provjere | Nakon dohvata podataka, korisniku su prikazani na stranici aplikacije, sa svim potrebnim informacijama, nadalje nakon svakog klik mišem na određeni parametar, korisniku se pregled promijen po tome kako ih je on odabrao.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
 
@@ -91,7 +91,7 @@ Naziv|Opis
 Identifikator|FZ-3
 Zahtjev|Sustav će omogućiti korisniku izradu izvješća o stanju materijala.
 Obrazloženje | Korisnik treba imati mogućnost izrade izvješća o pojedinim materijalima, s opcijom odabira materijala koji će biti uključeni u izvješće, bilo da se radi o jednom materijalu ili više njih. Izvješće treba sadržavati sljedeće informacije: trenutačni količinski iznos svakog materijala, ukupan iznos, postotak popunjenog kapaciteta, postotak kritičnog stanja, cijenu materijala po kilogramu te trenutnu ukupnu cijenu proizvoda (trenutačni kapacitet * cijena po kilogramu). Korisnik bi trebao imati opciju ispisa izvješća unutar same aplikacije, u PDF-u, Word dokumentu ili putem printanja. Ograničenje je da nema mogućnost ispisa informacija o tome tko je zahtijevao izvješće. Također, korisnik ne može primijeniti više metoda ispisa na isto izvješće, već mora odabrati jedan format za ispis.
-Način provjere | Pregled samog izvješća nakon podnesenog zahtjeva uz sve informacije koje trebaju biti prikazane u istom.
+Način provjere | Pregled samog izvješća nakon podnesenog zahtjeva uz sve informacije koje su prikazane u istom.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
 
@@ -100,7 +100,7 @@ Naziv|Opis
 Identifikator|FZ-4
 Zahtjev|Sustav će omogućiti korisniku prikaz statistički podataka
 Obrazloženje |Softver bi trebao omogućiti korisnicima dohvat statističkih podataka o materijalima putem prikladnog sučelja. Ovi statistički podaci mogu obuhvaćati: Ukupnu količinu svakog materijala dostupnog u sustavu.Prosječnu cijenu materijala.Najčešće korištene materijale.Trendove potrošnje materijala kroz vremensko razdoblje.Sučelje bi trebalo omogućiti korisnicima intuitivan pregled ovih statističkih podataka kroz filtre i opcije sortiranja, te bi trebali biti prikazani i numerički i/ili grafički, ovisno o njihovoj prirodi. Ograničenja pri prikazu statističkih podataka mogu uključivati nasumične promjene podataka u sučelju radi simuliranja promjena.U tom slučaju, korisnik bi trebao ručno izmijeniti podatke u odgovarajućem sučelju da bi se primijenile promjene.
-Način provjere | Nasumičan prikaz statističkih podatka korisniku, sa odgovarajućim podatcima, svaki filter koji je omogućen korisniku bi trebao pravilno raditi.
+Način provjere | Nasumičan prikaz statističkih podatka korisniku, sa odgovarajućim podatcima, svaki filter koji je omogućen korisniku pravilno radit.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
 
@@ -109,7 +109,7 @@ Naziv|Opis
 Identifikator|FZ-5
 Zahtjev|Sustav će omogućiti administratoru kreiranje korisničkog računa
 Obrazloženje | Administrator mora imati način da stvori račun za postojeće i buduće zaposlenike. Za to se zahtjeva funkcionalnost aplikacije gdje se može staviti svi potrebni osobni podaci korisnika za kojeg se stvara račun, korisničko ime i zaporku.  
-Način provjere | Nakon unosa svih potrebnih informacija o novom računu, provjerit će se uspješnost stvaranja računa. Trebao bi biti vidljiv u bazi podataka o računima i trebao bi se moći prijaviti u sustav s tim podacima.
+Način provjere | Nakon unosa svih potrebnih informacija o novom računu, provjerit će se uspješnost stvaranja računa. Vidljiv je u bazi podataka o računima i može se prijaviti u sustav s tim podacima.
 Prioritet[1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjev, administracija.
 
@@ -118,8 +118,8 @@ Naziv|Opis
 Identifikator|FZ-6
 Zahtjev|Sustav će omogućiti administratoru modificiranje podataka o materijalima.
 Obrazloženje | Ovo uključuje koje sve materijale imaju na skladištu, mijenjanje vrijednosti kapaciteta, postotak kritičnog postotka i cijene po kilogramu za svaki proizvod. Svrha ovoga je dugoročna i kratkotrajna fleksibilnost softverskog rješenja jer nije realno očekivati fiksnu cijenu po kilogramu, niti kapaciteta skladišta.  
-Način provjere | Trebao bi administrator kroz njegovo sučelje moći mijenjati sve potrebne vrijednosti i iste bi trebale biti vidljive na svim aplikacijama drugih korisnika.
-Prioritet[1-5] | 3
+Način provjere | Administrator kroz njegovo sučelje može mijenjati sve potrebne vrijednosti i biti će vidljive na svim aplikacijama drugih korisnika.
+Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev, administracija.
 
 Naziv|Opis
@@ -127,7 +127,7 @@ Naziv|Opis
 Identifikator|FZ-7
 Zahtjev|Sustav će omogućiti korisniku mogućnost printanja preko aplikacije
 Obrazloženje | Mogućnost printanja preko aplikacije pruža praktičan način za korisnike da dobiju fizičke kopije podataka ili izvješća koje su generirali u sustavu. Ovo olakšava dijeljenje informacija s drugima ili arhiviranje važnih dokumenata. Integracija funkcionalnosti printanja u aplikaciju eliminira potrebu za korištenjem vanjskih programa ili dodatnih koraka da bi se dokumenti ispisali, čime se poboljšava korisničko iskustvo i povećava učinkovitost korištenja sustava.
-Način provjere | Korisnik će odabrati opciju za printanje, potom će iskočiti sučelje sa sukladnim mogućnostima o količini i formatu printanja. Na kraju bi trebao iz printera dobiti papirnu kopiju dokumenta.
+Način provjere | Korisnik će odabrati opciju za printanje, potom će iskočiti sučelje sa sukladnim mogućnostima o količini i formatu printanja. Na kraju bi će printera dobiti papirnu kopiju dokumenta.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev, uprava.
 
@@ -136,7 +136,7 @@ Naziv|Opis
 Identifikator|FZ-8
 Zahtjev|Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte.
 Obrazloženje | Samo sama aplikacija i administratori će imati mogućnost slanja ovih obavijesti. Aplikacija bi trebala obavještavati korisnike o određenim stvarima na primjer: <ul><li>Postotak stanja nekog materijala prilazi kritičnom stanju (predlažemo do 5%)</li><li>Postotak stanja nekog materijala prilazi 100% (predlažemo obavijest nakon prelaska 90% kapaciteta)</li><li>Obavijesti administratora, direktora ili drugih voditelja centra za recikliranje</li></ul>Trebao bi administrator imati mogućnost slanja obavijesti ručno ili automatski zadati sistemu slanje, oviseći koja je vrsta obavijesti. 
-Način provjere | Nakon automatskog odabira slanja ili ručnog, obavijest bi trebala stići svim korisnicima kojima je namijenjena
+Način provjere | Nakon automatskog odabira slanja ili ručnog, obavijest će stići svim korisnicima kojima je namijenjena
 Prioritet[1-5] | 5
 Izvor/Porijeklo | Administracija.
 
@@ -145,7 +145,7 @@ Naziv|Opis
 Identifikator|FZ-9
 Zahtjev|Sustav će omogućiti praćenje povijesti ažuriranja za svaki materijal uz dokumentiranje svakih metapodataka.
 Obrazloženje | Praćenje povijesti promjena za svaki materijal je bitno radi osiguranja transparentnosti i pouzdanosti podataka. Dokumentiranje svake akcije omogućuje korisnicima da vide kako se materijali mijenjaju tijekom vremena, što je ključno za donošenje informiranih odluka. Pohrana relativnih metapodataka omogućuje detaljan uvid u svaku promjenu, uključujući tko je izvršio promjenu, kada je izvršena i koje su specifične informacije bile promijenjene. Ovo poboljšava transparentnost, olakšava praćenje odgovornosti i pomaže u rješavanju eventualnih problema s podacima.
-Način provjere | Nakon bilo kakve promjene nekog materijala. Trebao bi isti korak biti spremljen u povijesti promjena, sa svim podatcima o modifikaciji.
+Način provjere | Nakon bilo kakve promjene nekog materijala. Spremanjem tog koraka, ažuriraju se povijesti promjena, sa svim podatcima o modifikaciji.
 Prioritet[1-5] | 3
 Izvor/Porijeklo | Uprava centra za recikliranje.
 
@@ -158,6 +158,15 @@ Način provjere | Nakon određene modifikacija, primjerice brisanje računa. Vi�
 Prioritet[1-5] | 3
 Izvor/Porijeklo | Administracija.
 
+Naziv|Opis
+-|-
+Identifikator|FZ-11
+Zahtjev| Sustav će omogućiti korisniku prijavu na sustav.
+Obrazloženje | Kako bi korisnik mogao se prijaviti na aplikaciju u bilo kojem trenutku, da imaju pristup aplikaciji od bilo kojeg računala sa preuzetom aplikacijom na radnom mjestu.
+Način provjere | Nakon upisa podataka u potrebna polja, korisnik dolazi na početnu stranicu, i u gornjem desnom kutu može viditi podatke svoga računa.
+Prioritet[1-5] | 2
+Izvor/Porijeklo | Administracija.
+
 ## 3.1. Dinamika realizacije zahtjeva
 U inicijalnoj verziji softvera, biti će realizirani samo zahtjevi sa prioritetima 1 i 2
 to su:
@@ -167,10 +176,11 @@ to su:
 * **FZ-3** - Sustav će omogućiti korisniku izradu izvješća o stanju materijala.
 * **FZ-4** - Sustav će omogućiti korisniku prikaz statistički podataka.
 * **FZ-5** - Sustav će omogućiti administratoru kreiranje korisničkog računa.
+* **FZ-6** - Sustav će omogućiti administratoru modificiranje podataka o materijalima.
 * **FZ-7** - Sustav će omogućiti korisniku mogućnost printanja preko aplikacije.
+* **FZ-11** - Sustav će omogućiti korisniku prijavu na sustav.
 
 Tek u budućim iteracijama će ostali Funkcijski zahtjevi biti dodani, i naravno ima prostor za potencijalno još zahtjeva u još daljnim iteracijama, kojima se ovaj dokument ne bavi, zahtjevim u budućim iteracijama su:
-* **FZ-6** - Sustav će omogućiti administratoru modificiranje podataka o materijalima.
 * **FZ-8** - Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte.
 * **FZ-9** - Sustav će omogućiti praćenje povijesti ažuriranja za svaki materijal uz dokumentiranje svakih metapodataka.
 * **FZ-10** - Sustav će omogućiti administratoru upravljanje korisničkim dozvolama i pristupom podacima putem administratorskog sučelja.
