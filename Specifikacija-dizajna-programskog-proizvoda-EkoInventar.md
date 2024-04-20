@@ -8,7 +8,7 @@
 U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Ručnog unosa podataka o materijalu" i "Izrade izvješća o stanju materijala" imamo vezu <<include>> jer je potrebno imati unesene podatke kako bi ih uopće mogli prikazati u izvješću. Također, između "Prijava u sustav" i "Kreiranja korisničkog računa", te "Modificiranja podataka o materijalima" imamo veze <<include>> jer moramo biti prijavljeni kao administratori ako želimo raditi bilo koju od ovih dvije mogućnosti. Imamo i vezu između "Prikazivanja pretraženih podataka o materijalu" i "Prikazivanja statističkih podataka" koja je označena s <<extend>>, jer nakon prikaza imamo opciju prikazivanja istih podataka na drugačiji način, ali to nije potrebno i korisnik može obaviti obje radnje neovisno jednu o drugoj.
 
 ## 2.2 Specifikacija slučaja korištenja - Modificiranje podataka o materijalima
-### 2.2.1 Detaljna specifikacija - Modifiiciranje podataka o materijalima
+### 2.2.1 Detaljna specifikacija - Modificiranje podataka o materijalima
 Naziv|Opis
 ------|--------- 
 Naziv| Modificiranje podataka o materijalima
