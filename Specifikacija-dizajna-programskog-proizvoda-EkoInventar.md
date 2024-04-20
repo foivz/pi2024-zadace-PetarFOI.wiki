@@ -26,3 +26,8 @@ Alternativni procesi| <ul><li>(1-2) Isti koa i standardni proces</li><li>(3) stv
 ![Skica ekrana 1](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Modifikacija%201.jpg)
 ![Skica ekrana 2](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Modifikacija%202.jpg)
 
+
+## 2.2.3 Dijagram slijeda - Modifikacija podataka o materijalima
+![Dijagram slijeda - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%20-%20Modificiranje.jpg)
+
+U konkretan slučaj korištenja SučeljeModificiranja predstavlja sučelje između sustava i nastavnika, te joj dodjeljujemo stereotip granice. Unositelj možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole (engl. control). SmještajnaJedinica dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove smještajne jedinice. Interakcija započinje tako što Vlasnik u FormaUnosa unosi nove podatke o smještajnoj jedinici, Unositelj preuzimati unesene podatke i provjerava njihovu ispravnost. Ako je unos neispravan, FormaUnosa će prikazati poruku o neispravnosti podataka inače će unositelj stvoriti nove smještajne jedinice na osnovu preuzetih podataka i pohraniti u spremište podataka SmještajnaJedinica
