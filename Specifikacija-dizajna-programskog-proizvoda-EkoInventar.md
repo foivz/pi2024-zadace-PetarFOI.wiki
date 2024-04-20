@@ -12,7 +12,7 @@ U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Ru
 Naziv|Opis
 ------|--------- 
 Naziv| Modifiiciranje podataka o materijalima
-Kratki opis| Po potrebi, administratori mogu promjeniti određene dijelove podataka o materijalima, njihovu cijenu, maksimalan kapacitet, kritično stanje i mogu brisati/dodavati nove materijale u sustav.
+Kratki opis| Po potrebi, administratori mogu promjeniti određene dijelove podataka o materijalima, njihovu cijenu, maksimalan kapacitet, kritično stanje i mogu dodavati nove materijale u sustav.
 Sudionici| Administrator
 Okidači| Administrator pristupa sučelju za modificiranje podataka o materijalima
 Preduvjet| Administrator je prijavljen u aplikaciju.
@@ -30,4 +30,6 @@ Alternativni procesi| <ul><li>(1-2) Isti koa i standardni proces</li><li>(3) stv
 ## 2.2.3 Dijagram slijeda - Modifikacija podataka o materijalima
 ![Dijagram slijeda - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%20-%20Modificiranje.jpg)
 
-U konkretan slučaj korištenja SučeljeModificiranja predstavlja sučelje između sustava i administratora, te joj dodjeljujemo stereotip granice.
+U konkretnom slučaju korištenja, SučeljeModificiranja predstavlja sučelje između sustava i administratora, te mu dodjeljujemo stereotip granica.
+Modifikator je kontrolni element koji upravlja interakcijom i provjerava točnost našeg unosa, pa mu dodjeljujemo stereotip kontrole (engl. control).
+Materijal dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove materijale i modificirati postojeće. Interakcija počinje tako da Administrator u SučeljeModificiranja otvara sučelje, odabire koji materijal želi modificirati ili odabire da želi unjeti novi materijal. Modifikator provjerava odgovarajuće podatke oviseći je li su modifikacija ili stvaranje, ako su ispravi podaci, šalju se do Materijal pa šalje administratoru u uspješnom unosu, inače šalje o ne uspješnom unosu
