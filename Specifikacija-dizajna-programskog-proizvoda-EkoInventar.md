@@ -11,7 +11,7 @@ U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Ru
 ### 2.2.1 Detaljna specifikacija - Modifiiciranje podataka o materijalima
 Naziv|Opis
 ------|--------- 
-Naziv| Modifiiciranje podataka o materijalima
+Naziv| Modificiranje podataka o materijalima
 Kratki opis| Po potrebi, administratori mogu promjeniti određene dijelove podataka o materijalima, njihovu cijenu, maksimalan kapacitet, kritično stanje i mogu dodavati nove materijale u sustav.
 Sudionici| Administrator
 Okidači| Administrator pristupa sučelju za modificiranje podataka o materijalima
