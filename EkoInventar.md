@@ -162,8 +162,8 @@ Izvor/Porijeklo | Administracija.
 U inicijalnoj verziji softvera, biti će realizirani samo zahtjevi sa prioritetima 1 i 2
 to su:
 
-* **FZ-1** - Sustav će omogućiti ručni unos podataka o materijalu (samo brojčane vrijednosti).
-* **FZ-2** - Sustav će omogućiti prikaz dohvaćenih podataka.
+* **FZ-1** - Sustav će omogućiti ručni unos podataka o materijalu.
+* **FZ-2** - Sustav će omogućiti prikazivanje pretraženih podataka o materijalima.
 * **FZ-3** - Sustav će omogućiti korisniku izradu izvješća o stanju materijala.
 * **FZ-4** - Sustav će omogućiti korisniku prikaz statistički podataka.
 * **FZ-5** - Sustav će omogućiti administratoru kreiranje korisničkog računa.
@@ -171,15 +171,15 @@ to su:
 
 Tek u budućim iteracijama će ostali Funkcijski zahtjevi biti dodani, i naravno ima prostor za potencijalno još zahtjeva u još daljnim iteracijama, kojima se ovaj dokument ne bavi, zahtjevim u budućim iteracijama su:
 * **FZ-6** - Sustav će omogućiti administratoru modificiranje podataka o materijalima.
-* **FZ-8** - Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte. Samo sama aplikacija i administratori će imati mogućnost slanja ovih obavijesti.
-* **FZ-9** - Sustav će omogućiti praćenje povijesti promjena za svaki materijal uz dokumentiranje svake akcije kao što su dodavanje, modifikacija ili brisanje uz pohranu uz pohranu relativnih metapodataka.
+* **FZ-8** - Sustav će omogućiti prikaz obavijesti korisnicima putem korisničkog sučelja ili e-pošte.
+* **FZ-9** - Sustav će omogućiti praćenje povijesti ažuriranja za svaki materijal uz dokumentiranje svakih metapodataka.
 * **FZ-10** - Sustav će omogućiti administratoru upravljanje korisničkim dozvolama i pristupom podacima putem administratorskog sučelja.
-
 ## 4. NEFUNKCIONALNI ZAHTJEVI
 
   ### 4.1. Izgled softvera
    NFZ-1 - Sustav će interakciju s korisnikom i administratorom omogućiti preko grafičkog sučelja.
-   NFZ-2 - Sustav će imati kelly-green - bijelu paletu boja
+
+   NFZ-2 - Sustav će imati kelly-green - bijelu paletu boja.
 
  ### 4.2. Performanse softvera
   NFZ-3 - Lokalne (ne ovisne o internetu) funkcionalnosti će biti dostupne 24 sata u danu 365 dana u godini.
