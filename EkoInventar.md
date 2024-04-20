@@ -9,7 +9,10 @@ Dokument je namijenjen softverskom arhitektu kao uputa za modeliranje aplikacije
 U javnom sektoru, softversko rješenje "EkoInventar" koristi se kao sustav za evidentiranje, praćenje evidencije i općeniti pregled rada centra za recikliranje. Ovo je potpuno novo rješenje, s obzirom na nedostatak centraliziranog sustava za evidentiranje do sada. Softver omogućuje jednostavan pristup informacijama o reciklirajućim materijalima, rezervacijama te statističkim podacima o kupljenim materijalima i stanju skladišta. Funkcionalnosti uključuju unos i izmjenu stanja materijala, autonomni ispis postotka kapaciteta skladišta te obavještavanje ako dostigne kritično stanje. Važno je napomenuti da softver neće samostalno mijenjati ili predviđati stanje skladišta. Materijali koji će se pratiti u softveru su: papir, plastika, staklo i metal. Za svaki od njih bit će navedena cijena po kilogramu u eurima, odvojeno u jednoj tablici. Kapacitet skladišta i kritično stanje za svaki materijal bit će prikazani u drugoj tablici.
 
 U aplikaciji "EkoInventar" detaljno se prate cijene materijala kako bi korisnici imali jasnu sliku o financijskim aspektima recikliranja. Na primjer, cijena papira iznosi 0.03 eura po kilogramu, plastike 0.04 eura po kilogramu, stakla 0.02 eura po kilogramu i metala 0.06 eura po kilogramu. Također, evidentirani su i trenutni kapaciteti skladišta za svaki od materijala: papir (2000 kg), plastika (3000 kg), staklo (2500 kg) i metal (1500 kg). Ovim se osigurava efikasno upravljanje zaliham i praćenje financijskih aspekata recikliranja.
+Zadano kritično stanje je: 20% za Papir, 15% za Plastiku, 10% za Staklo i 5% za Metal.
+
 Aplikacija će biti prikazana kroz persektivu Administratora kao korisničke ovlasti, koja je objasnjena u donjem dijelu dokumenta. 
+
 
 ### 1.3. Definicije, akronimi i skraćenice 
 **OS (Operacijski sustav)** - Temeljni program koji upravlja računalom i omogućava interakciju korisnika i računala.
