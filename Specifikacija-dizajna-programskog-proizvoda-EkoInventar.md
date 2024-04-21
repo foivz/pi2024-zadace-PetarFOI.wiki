@@ -27,22 +27,45 @@ Alternativni procesi| <ul><li>(1-2) Isti koa i standardni proces</li><li>(3) stv
 ![Skica ekrana 2](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Modifikacija%202.jpg)
 
 
-## 2.2.3 Dijagram slijeda - Modifikacija podataka o materijalima
+### 2.2.3 Dijagram slijeda - Modifikacija podataka o materijalima
 ![Dijagram slijeda - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%20-%20Modificiranje.jpg)
 
 U konkretnom slučaju korištenja, SučeljeModificiranja predstavlja sučelje između sustava i administratora, te mu dodjeljujemo stereotip granica.
 Modifikator je kontrolni element koji upravlja interakcijom i provjerava točnost našeg unosa, pa mu dodjeljujemo stereotip kontrole (engl. control).
 Materijal dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove materijale i modificirati postojeće. Interakcija počinje tako da Administrator u SučeljeModificiranja otvara sučelje, odabire koji materijal želi modificirati ili odabire da želi unijeti novi materijal. Modifikator provjerava odgovarajuće podatke ovisno o tome je li modifikacija ili stvaranje. Ako su podaci ispravni, šalju se do Materijala, koji ih potvrđuje i šalje administratoru kao uspješan unos; inače, šalje se obavijest o neuspješnom unosu.
 
-## 2.2.4 Dijagram aktivnosti - Modifikacija podataka o materijalima
+### 2.2.4 Dijagram aktivnosti - Modifikacija podataka o materijalima
 ![Dijagram aktivnosti - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Activity%20Diagram.jpg)
 
 U konkretnom slučaju korištenja imamo dva sudionika: Administratora i EkoInventar (sustav). Okidač je Administrator, pa se početni čvor nalazi u njegovoj domeni odgovornosti. Administrator otvara sučelje za modificiranje podataka, odabire novi materijal ili modifikaciju postojećeg, te unosi podatke. EkoInventar preuzima podatke, nakon čega provjerava svaki pojedinačni podatak kako bi utvrdio je li ispravno unesen (npr. ne smije biti negativne vrijednosti za cijenu). Ako je bilo koji podatak krivo unesen, sustav zaključuje aktivnost kao krivo unesenu. Inače, zaključuje aktivnost kao ispravno unesenu. Ako je provjera prošla s rezultatom točnog unosa, sustav vraća poruku Administratoru da je unos točan; u suprotnom, vraća poruku da je unos kriv.
 
-## 2.2.5 Dijagram klasa - Modifikacija podataka o materijalima
+### 2.2.5 Dijagram klasa - Modifikacija podataka o materijalima
 
 ![Dijagram klasa - Modifikacija](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Use%20Case%20Diagram2.jpg)
 
 
 U ovom slučaju imamo pet klasa. Veza između Administratora i Osobe je generalizacija, jer klasa Osoba generalizira ono što se pojavljuje više puta.
 Između Administratora i SučeljaModificiranja te Materijala imamo usmjerene asocijacije, jer klasa Administrator ima znanje o tim klasama, dok obrnuto ne vrijedi. Klasa SučeljeModificiranja putem metode getAtribute dohvaća objekt klase Modifikator, što predstavlja osnovnu agregaciju. Instanca Materijala uvijek nastaje unutar već postojeće instance klase Modifikator, pa je prikazana kao kompozicija.
+
+## 2.3 Specifikacija slučaja korištenja - Prikazivanje pretraženih podataka o materijalima
+### 2.3.1 Detaljna specifikacija - Prikazivanje pretraženih podataka o materijalima
+
+Naziv|Opis
+------|--------- 
+Naziv| Prikazivanje pretraženih podataka o materijalima
+Kratki opis| Korisnici mogu pretraživati podatke o materijalima koji su u bazi podataka, to im omogućuje lakše pronalaženje, provjeru i planiranje oko svih poslova vezanih sa materijalima. 
+Sudionici| Korisnik
+Okidači| Korisnikpristupa sučelju za pretraživanje
+Preduvjet| Korisnikje prijavljen u aplikaciju.
+Stanje sustava nakon uspješnog izvršenja| Pretraženi materijali su vidljivi na ekranu
+Iznimke| Korisnikpretražuje materijal koji nisu u sustavu
+Stanje sustava nakon pojave iznimke| Sustav prikazuje praznu okolinu u sučelju gdje bi se inače nalazili podaci
+Standardni proces| <ol><li>Korisnikpristupa sučelju za pretraživanje</li><li>Sustav prikazuje sve informacije</li><li>Administrator unosi naziv materijala za pretragu</li><li>Sustav vraća informacije o materijalu</li><li>Podaci su vidljivi na ekranu korisnika</li></ol>
+Alternativni procesi| <ul><li>(1-3) Isti kao i standardni proces</li><li>(4) sustav ne vraća informacije</li><li>(5)Nema vidljivog sadržaja u pretražitelju</li></ul>
+
+### 2.3.2 Skice ekrana uključenih - Prikazivanje pretraženih podataka o materijalima
+![Skica ekrana - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Pretra%C5%BEivanje.jpg)
+
+### 2.3.3 Dijagram slijeda - Prikazivanje pretraženih podataka o materijalima
+![Dijagram slijeda - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%202.jpg)
+Interakciju započine Korisnik
