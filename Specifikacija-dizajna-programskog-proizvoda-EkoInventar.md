@@ -68,4 +68,10 @@ Alternativni procesi| <ul><li>(1-3) Isti kao i standardni proces</li><li>(4) sus
 
 ### 2.3.3 Dijagram slijeda - Prikazivanje pretraženih podataka o materijalima
 ![Dijagram slijeda - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%202.jpg)
-Interakciju započine Korisnik
+
+Interakciju započine Korisnik pristupom prikazu sučelja za pretraživanje. FormaPretraživanja je sučelje među korisnika i sustava, granica. Pretraživač je kontrolni element koji je stereotip kontrole. Materijal je entitet koji je spremište svih podataka i ovdje je Baza podataka iz koje se čitaju sve što se pretražuje. Nakon što korisnik unese naziv za pretraživanje Pretraživač se spaja sa bazom podataka i vraća sve podatke iz njega. Tada će korisniku biti prikazani rezultati pretraživanja ili u suprotnom neće ništa biti prikazano.
+
+### 2.3.4 Dijagram aktivnosti - Prikazivanje pretraženih podataka o materijalima
+![Dijagram aktivnosti - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20aktivnosti%202.jpg)
+
+Sudionici su korisnik i EkoInventar. Incijalnu interakciju započinje korisnik upisom određenog naziva. Potom sustav dohvati taj string i provjerava ga od Bazu podataka. Usporedi svaki materijal s stringom imaju li nešto slično (tipa "taklo" je string koji se nazali u "Staklo" pa vrijedi pretraga), i tako ide kroz svaki materijal. Svaki koji ima isti string priprema ga za prikaz, a ostale zanemari. Ako postoji barem 1 materijal pripremljen za prikaz, sustav korisniku ih sve prikaže. Ako ne postoji, nema šta prikazati.
