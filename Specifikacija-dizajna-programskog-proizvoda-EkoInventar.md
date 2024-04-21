@@ -75,3 +75,6 @@ Interakciju započine Korisnik pristupom prikazu sučelja za pretraživanje. For
 ![Dijagram aktivnosti - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20aktivnosti%202.jpg)
 
 Sudionici su korisnik i EkoInventar. Incijalnu interakciju započinje korisnik upisom određenog naziva. Potom sustav dohvati taj string i provjerava ga od Bazu podataka. Usporedi svaki materijal s stringom imaju li nešto slično (tipa "taklo" je string koji se nazali u "Staklo" pa vrijedi pretraga), i tako ide kroz svaki materijal. Svaki koji ima isti string priprema ga za prikaz, a ostale zanemari. Ako postoji barem 1 materijal pripremljen za prikaz, sustav korisniku ih sve prikaže. Ako ne postoji, nema šta prikazati.
+
+### 2.3.5 Dijagram klasa - Prikazivanje pretraženih podataka o materijalima
+![Dijagram klasa- Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20klasa.jpg)
