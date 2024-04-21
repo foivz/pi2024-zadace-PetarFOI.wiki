@@ -1,0 +1,18 @@
+# O projektu
+
+## 2.1 [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#21-opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+## 2.2. [Specifikacija slučaja korištenja - Modificiranje podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja---modificiranje-podataka-o-materijalima)
+   - 2.2.1 [Detaljna specifikacija - Modificiranje podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#221-detaljna-specifikacija---modificiranje-podataka-o-materijalima)
+   - 2.2.2 [Skice ekrana uklju;enih - Modifikacije podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#222-skice-ekrana-ukljuenih---modifikacije-podataka-o-materijalima)
+   - 2.2.3 [Dijagram slijeda - Modifikacija podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#223-dijagram-slijeda---modifikacija-podataka-o-materijalima)
+   - 2.2.4 [Dijagram aktivnosti - Modifikacija podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#224-dijagram-aktivnosti---modifikacija-podataka-o-materijalima)
+   - 2.2.5 [Dijagram klasa - Modifikacija podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#225-dijagram-klasa---modifikacija-podataka-o-materijalima)
+
+## 2.3 [Specifikacija slučaja korištenja - Prikazivanje pretraženih podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#23-specifikacija-slu%C4%8Daja-kori%C5%A1tenja---prikazivanje-pretra%C5%BEenih-podataka-o-materijalima)
+   - 2.3.1 [Detaljna specifikacija - Prikazivanje pretraženih podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#231-detaljna-specifikacija---prikazivanje-pretra%C5%BEenih-podataka-o-materijalima)
+   - 2.3.2 [Skice ekrana uključenih - Prikazivanje pretraženih podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#232-skice-ekrana-uklju%C4%8Denih---prikazivanje-pretra%C5%BEenih-podataka-o-materijalima)
+   - 2.3.3 [Dijagram slijeda - Prikazivanje pretraženih podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#233-dijagram-slijeda---prikazivanje-pretra%C5%BEenih-podataka-o-materijalima)
+   - 2.3.4 [Dijagram aktivnosti - Prikazivanje pretraženih podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#234-dijagram-aktivnosti---prikazivanje-pretra%C5%BEenih-podataka-o-materijalima)
+   - 2.3.5 [Dijagram klasa - Prikazivanje pretraženih podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#235-dijagram-klasa---prikazivanje-pretra%C5%BEenih-podataka-o-materijalima)
+## 2.4. [Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#24-kompletan-dijagram-klasa)
+## 2.5. [Kompletan model podataka (ERA Dijagram)](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#25-kompletan-model-podataka-era-dijagram)
