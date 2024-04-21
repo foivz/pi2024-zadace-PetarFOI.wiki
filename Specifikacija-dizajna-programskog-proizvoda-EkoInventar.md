@@ -67,7 +67,7 @@ Alternativni procesi| <ul><li>(1-3) Isti kao i standardni proces</li><li>(4) sus
 ![Skica ekrana - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Skica%20-%20Pretra%C5%BEivanje.jpg)
 
 ### 2.3.3 Dijagram slijeda - Prikazivanje pretraženih podataka o materijalima
-![Dijagram slijeda - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%202.jpg)
+![Dijagram slijeda - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagramslijeda%202.jpg)
 
 Interakciju započinje Korisnik pristupom sučelju za pretraživanje. FormaPretraživanja je sučelje između korisnika i sustava, definirajući granicu. Pretraživač je kontrolni element stereotipan za kontrolu. Materijal je entitet koji sadrži sve podatke, poput baze podataka iz koje se čitaju podaci za pretraživanje. Nakon što korisnik unese naziv za pretraživanje, Pretraživač se spaja s bazom podataka i vraća rezultate pretraživanja korisniku ili, ako nema rezultata, ne prikazuje ništa.
 
