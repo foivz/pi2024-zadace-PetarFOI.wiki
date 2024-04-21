@@ -89,7 +89,7 @@ Naziv|Opis
 -|-
 Identifikator|FZ-2
 Zahtjev|Sustav će omogućiti prikazivanje pretraženih podataka o materijalima.
-Obrazloženje | Korisnik treba imati način za pregled podataka koji su pretraženi, uz dodatne mogućnosti sortiranja podataka prema različitim parametrima. To uključuje sortiranje po postotku, kako od najvećeg prema najmanjem, tako i obrnuto, te sortiranje po datumu zadnje izmjene, kako od najkasnijeg prema najranijem, tako i obrnuto. Također, treba omogućiti sortiranje po količini, kako od najveće prema najmanjoj, tako i obrnuto, uzimajući u obzir jediničnu cijenu prikazanu u eur/kg, i to od najskuplje do najjeftinije i obrnuto. Ograničenje je da zahtjev ne može filtrirati po prilagođenim filterima, tj. filterima koji nisu navedeni u obrazloženju.
+Obrazloženje | Korisnik treba imati način za pregled podataka koji su pretraženi Ograničenje je da zahtjev ne može pretraživati podatke ako nisu uneseni.
 Način provjere | Nakon dohvata podataka, korisniku su prikazani na stranici aplikacije, sa svim potrebnim informacijama, nadalje nakon svakog klik mišem na određeni parametar, korisniku se pregled promijen po tome kako ih je on odabrao.
 Prioritet[1-5] | 2
 Izvor/Porijeklo | Korisnički zahtjev.
