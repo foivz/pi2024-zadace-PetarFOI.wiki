@@ -33,7 +33,7 @@
 
 ----------------------------------
 
-# O projektu
+# Specifikacija dizajna programskog proizvoda EkoInventar
 
 ## 2.1 [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#21-opis-slu%C4%8Dajeva-kori%C5%A1tenja)
 ## 2.2. [Specifikacija slučaja korištenja - Modificiranje podataka o materijalima](https://github.com/foivz/pi2024-zadace-PetarFOI/wiki/Specifikacija-dizajna-programskog-proizvoda-EkoInventar#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja---modificiranje-podataka-o-materijalima)
