@@ -69,12 +69,19 @@ Alternativni procesi| <ul><li>(1-3) Isti kao i standardni proces</li><li>(4) sus
 ### 2.3.3 Dijagram slijeda - Prikazivanje pretraženih podataka o materijalima
 ![Dijagram slijeda - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20slijeda%202.jpg)
 
-Interakciju započine Korisnik pristupom prikazu sučelja za pretraživanje. FormaPretraživanja je sučelje među korisnika i sustava, granica. Pretraživač je kontrolni element koji je stereotip kontrole. Materijal je entitet koji je spremište svih podataka i ovdje je Baza podataka iz koje se čitaju sve što se pretražuje. Nakon što korisnik unese naziv za pretraživanje Pretraživač se spaja sa bazom podataka i vraća sve podatke iz njega. Tada će korisniku biti prikazani rezultati pretraživanja ili u suprotnom neće ništa biti prikazano.
+Interakciju započinje Korisnik pristupom sučelju za pretraživanje. FormaPretraživanja je sučelje između korisnika i sustava, definirajući granicu. Pretraživač je kontrolni element stereotipan za kontrolu. Materijal je entitet koji sadrži sve podatke, poput baze podataka iz koje se čitaju podaci za pretraživanje. Nakon što korisnik unese naziv za pretraživanje, Pretraživač se spaja s bazom podataka i vraća rezultate pretraživanja korisniku ili, ako nema rezultata, ne prikazuje ništa.
 
 ### 2.3.4 Dijagram aktivnosti - Prikazivanje pretraženih podataka o materijalima
 ![Dijagram aktivnosti - Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20aktivnosti%202.jpg)
 
-Sudionici su korisnik i EkoInventar. Incijalnu interakciju započinje korisnik upisom određenog naziva. Potom sustav dohvati taj string i provjerava ga od Bazu podataka. Usporedi svaki materijal s stringom imaju li nešto slično (tipa "taklo" je string koji se nazali u "Staklo" pa vrijedi pretraga), i tako ide kroz svaki materijal. Svaki koji ima isti string priprema ga za prikaz, a ostale zanemari. Ako postoji barem 1 materijal pripremljen za prikaz, sustav korisniku ih sve prikaže. Ako ne postoji, nema šta prikazati.
+Sudionici su Korisnik i EkoInventar. Interakciju započinje Korisnik upisom određenog naziva. Sustav zatim dohvaća taj string i provjerava ga u bazi podataka, uspoređujući ga s nazivima materijala. Svaki materijal koji ima sličan naziv priprema se za prikaz, dok se ostali zanemaruju. Ako postoji barem jedan materijal pripremljen za prikaz, sustav ih prikaže korisniku; inače, nema prikaza.
 
 ### 2.3.5 Dijagram klasa - Prikazivanje pretraženih podataka o materijalima
 ![Dijagram klasa- Pretraživanje](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Dijagram%20klasa.jpg)
+
+U ovom slučaju imamo 5 klase. Osoba generalizira ono što se pojavljuje u više klasa. Administrator i Korisnik su povezani s Pretraživačem, imajući znanje o toj klasi i mogu pristupiti njenim vidljivim atributima, dok obrnuto ne vrijedi. Na kraju, postoji veza između Pretraživača i Materijala, gdje se uspoređuje postojanost podataka koje je Korisnik i/ili Administrator pretražio.
+
+### 2.3.6 Kompletan dijagram klasa
+![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-PetarFOI/blob/master/Documentation/Kompletni%20dijagram.jpg)
+
+U kompletnom dijagramu klasa imamo sedam klasa. Veza između Administratora, Korisnika i Osobe je generalizacija jer Osoba obuhvaća ono što se pojavljuje u više klasa. Administrator i SučeljeModificiranja te Materijal imaju usmjerene asocijacije, jer klasa Administrator ima znanje o tim klasama, dok obrnuto ne vrijedi. Na isti način su povezani Administrator i Korisnik s Pretraživačem. Instanca klase Materijal uvijek nastaje u Modifikatoru i Pretraživaču, pa su veze kompozicije. Klasa SučeljeModificiranja putem metode getAtribute dohvaća objekt klase Modifikator.
